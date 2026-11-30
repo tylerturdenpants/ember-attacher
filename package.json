@@ -16,6 +16,6 @@
     "@babel/plugin-transform-class-static-block": "^8.1.2",
     "@glimmer/component": "^2.2.1",
     "@glimmer/tracking": "^1.1.2",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   }
 }
