@@ -27,7 +27,7 @@
     "test:all": "ember try:each"
   },
   "dependencies": {
-    "ember-auto-import": "^2.13.1"
+    "ember-auto-import": "^2.13.2"
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
