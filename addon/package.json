@@ -75,7 +75,7 @@
   "dependencies": {
     "@ember/test-waiters": "^3.1.0 || ^4.0.0",
     "@embroider/addon-shim": "^1.11.0",
-    "@floating-ui/dom": "^1.8.0",
+    "@floating-ui/dom": "^1.8.1",
     "ember-modifier": "^4.2.2"
   },
   "peerDependencies": {
